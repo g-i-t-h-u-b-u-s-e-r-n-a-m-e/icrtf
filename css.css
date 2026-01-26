@@ -1,0 +1,107 @@
+body {
+    text-align: center;
+}
+.label {
+    width: 80%;
+    margin-left: 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    border: 5%;
+    border-style: solid;
+    border-color: black;
+    border-radius: 0.3cm;
+}
+.name{
+    border: 5%;
+    border-style: solid;
+    border-color: black;
+    border-radius: 0.3cm;
+    padding-left: 10%;
+    padding-right: 10%;
+}
+.link{
+    border: 5%;
+    border-style: solid;
+    border-color: black;
+    border-radius: 0.3cm;
+    padding-left: 2%;
+    padding-right: 2%;
+}
+.reason{
+    border: 5%;
+    border-style: solid;
+    border-color: black;
+    border-radius: 0.3cm;
+    padding-left: 20%;
+    padding-right: 20%;
+}
+#ballet{
+    font-family: "Ballet";
+}
+#flowcircular{
+    font-family: "Flow Circular";
+}
+#fuggles{
+    font-family: "Fuggles";
+}
+#barcode{
+    font-family: "Libre Barcode 39";
+}
+#ean13{
+    font-family: "Libre Barcode EAN13 Text";
+}
+#raleway{
+    font-family: "Raleway Dots";
+}
+#redact{
+    font-family: "Redacted";
+}
+#bungee{
+    font-family: "Bungee Hairline";
+}
+#stalem8{
+    font-family: "Stalemate";
+}
+#syncopate{
+    font-family: "Syncopate";
+}
+#glitchpop{
+    font-family: "Rubik Glitch Pop";
+}
+#zeyada{
+    font-family: "Zeyada";
+}
+#windsong{
+    font-family: "WindSong";
+}
+#vibes{
+    font-family: "Vibes";
+}
+#shizuru{
+    font-family: "Shizuru";
+}
+#storm{
+    font-family: "Rubik Storm";
+}
+#rock{
+    font-family: "Rock 3D";
+}
+#major{
+    font-family: "Major Mono Display";
+}
+#inspiration{
+    font-family: "Inspiration";
+}
+#leah{
+    font-family: "Fleur De Leah";
+}
+#festive{
+    font-family: "Festive";
+}
+#coral{
+    font-family: "Coral Pixels";
+}
+#choko{
+    font-family: "Chokokutai";
+}
